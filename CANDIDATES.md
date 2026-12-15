@@ -66,8 +66,14 @@ Cute personification, but it is still an alarm/overslept joke underneath, which 
 
 Likeable, least believable of the set, and the confidence tag is a well-worn closer.
 
+## 11. 8.1/10 — 116 chars (revision-pass addition)
+
+> Sorry — my calendar invited me in London time, so I arrived punctually to a meeting that had already become history.
+
+Added in a later revision pass as a variant of the winner. Same believable timezone mechanism, but "already become history" is a softer, more literary flip than the winner's blunt arithmetic of "exactly on time, four hours after the call ended", so the original stays chosen.
+
 ## Originality check
 
-All ten lines were written from scratch for this entry. The chosen line uses
+All lines were written from scratch for this entry. The chosen line uses
 no brand names, trademarks, song lyrics, or quoted material, and does not
 reuse a known joke skeleton verbatim.
